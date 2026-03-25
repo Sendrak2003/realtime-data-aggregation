@@ -1,0 +1,25 @@
+# Binaries
+gw-producer/producer
+gw-consumer/consumer
+
+# Environment files (keep .env.example)
+.env
+gw-producer/config.env
+gw-consumer/config.env
+
+# Go build cache
+*.test
+*.out
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker volumes data
+clickhouse_data/
